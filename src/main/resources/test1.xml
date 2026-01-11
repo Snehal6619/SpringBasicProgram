@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN 2.0//EN"
+			"https://www.springframework.org/dtd/spring-beans-2.0.dtd">
+		<beans>
+		<bean id="t" class="practiceAutowiring.TargetClass" autowire="byName"></bean>
+		<bean id="dc" class="practiceAutowiring.DependentClass">
+		<property name="id" value="1"></property>
+		<property name="name" value="sai"></property>
+		<property name="sal" value="12000"></property>
+		</bean>
+		</beans>

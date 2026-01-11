@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN 2.0//EN"
+			"https://www.springframework.org/dtd/spring-beans-2.0.dtd">
+		
+		<beans>
+	       <!-- Setter Injection
+			
+			<bean id="s" class="basicProgram.SetterInjection">
+			<property name="id" value="1"></property>
+			<property name="name" value="Snehal"></property>
+			</bean>   -->
+			 
+			 <!-- default constructor injection 
+			 <bean id="c" class="basicProgram.ConstructorInjection"></bean>  -->
+			 
+			 <!-- parameterized constructor
+			 <bean id="s1" class="basicProgram.ConstructorInjection">
+				<constructor-arg value="1" index="0" type="int"></constructor-arg>
+				<constructor-arg value="sai" index="1" type="String"></constructor-arg>
+			</bean>    -->
+
+		<!-- Collection Dependency Injection
+		<bean id="colle" class="basicProgram.CollectionDepdencyInjection">
+		<property name="names">
+		<list>
+		<value>"sai"</value>
+		<value>"shyam"</value>
+		<value>"sita"</value>
+		<value>"ram"</value>
+		</list>
+		</property>
+		</bean>   -->
+		
+		<!-- Map Dependency Injection  
+		<bean id="m" class="basicProgram.MapInjection">
+		<property name="emp">
+		<map>
+		<entry key="1" value="ram"></entry>
+		<entry key="2" value="shyam"></entry>
+		<entry key="3" value="ramesh"></entry>
+		</map>
+		</property>
+		</bean>  -->
+		
+		<!-- Object Dependency Injection -->
+		
+		<bean id="t" class="basicProgram.TargetClass">
+		<property name="dc" ref="d"></property>
+<!--  name madhe jo dc nav dil te target class madhlya depedent class referece ahe		  ref="d"  mhnje depdent class chya bean cha id ahe  -->
+		</bean>
+		<bean  id="d"  class="basicProgram.DepdentClass">
+		<property name="id" value="1"></property>
+		<property name="name" value="sai"></property>
+		</bean>
+
+			</beans>

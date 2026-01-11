@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN 2.0//EN"
+			"https://www.springframework.org/dtd/spring-beans-2.0.dtd">
+			
+			<beans>
+			<!--  byName-->
+			<!-- <bean name="employee" class="autowiring.EmployeeByName">
+			<property name="name" value="sai"></property>
+			<property name="id" value="101"></property>
+			
+			</bean>
+			
+			<bean id="company" class="autowiring.CompanyByName" autowire="byName"></bean>
+			 -->
+			<!--byType  
+			<bean name="employee1" class="autowiring.EmployeeByType">
+			<property name="name" value="sai"></property>
+			<property name="id" value="101"></property>
+			
+			</bean>
+			
+			<bean id="company1" class="autowiring.CompanyByType" autowire="byType">
+			</bean>  -->
+			
+			<!-- byConstructor
+			 <bean name="employee2" class="autowiring.EmployeeByConstructor">
+			<property name="name" value="sai"></property>
+			<property name="id" value="101"></property>
+			
+			</bean>
+			
+			<bean id="company2" class="autowiring.CompanyByConstructor" autowire="byConstructor">
+			</bean>  -->
+			
+			<!-- auto-detect  -->
+			<bean name="employee3" class="autowiring.EmployeeAutoDetect">
+			
+			<property name="id" value="101"></property>
+			<property name="name" value="sai"></property>
+			</bean>
+			
+			<bean id="company3" class="autowiring.CompanyAutoDetect" autowire="autodetect">
+			</bean>
+			</beans>
